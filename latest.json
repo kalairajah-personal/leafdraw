@@ -1,622 +1,226 @@
 [
  {
   "species": "ulmus-americana",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Brucea javanica"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "fagus-grandifolia",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Cordia myxa"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "betula-papyrifera",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 1.0,
-  "top5": 1.0,
-  "genus1": 1.0,
-  "recognised": 1.0,
-  "guess": "Betula papyrifera"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "castanea-dentata",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 1.0,
-  "genus1": 1.0,
-  "recognised": 1.0,
-  "guess": "Castanea sativa"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "populus-deltoides",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.5,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Zelkova serrata"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "tilia-americana",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.5,
-  "genus1": 0.5,
-  "recognised": 1.0,
-  "guess": "Tilia dasystyla"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "liriodendron-tulipifera",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.5,
-  "top5": 1.0,
-  "genus1": 1.0,
-  "recognised": 1.0,
-  "guess": "Liriodendron chinense"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "quercus-alba",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 1.0,
-  "top5": 1.0,
-  "genus1": 1.0,
-  "recognised": 1.0,
-  "guess": "Quercus alba"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "quercus-rubra",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 1.0,
-  "genus1": 1.0,
-  "recognised": 1.0,
-  "guess": "Quercus palustris"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "raphanus-raphanistrum",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Erucastrum gallicum"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "taraxacum-officinale",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Quercus petraea"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "achillea-millefolium",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Quercus frainetto"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "monstera-deliciosa",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 0.0,
-  "guess": null
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "magnolia-grandiflora",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Ficus insipida"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "prunus-serotina",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.5,
-  "recognised": 1.0,
-  "guess": "Prunus padus"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "salix-babylonica",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 0.0,
-  "guess": null
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "cornus-florida",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 0.0,
-  "guess": null
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "eucalyptus-globulus",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Apocynum cannabinum"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "cinnamomum-camphora",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.5,
-  "recognised": 1.0,
-  "guess": "Hoya latifolia"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "ilex-aquifolium",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 0.5,
-  "guess": null
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "chenopodium-album",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.5,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Zelkova serrata"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "bellis-perennis",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Zelkova serrata"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "ipomoea-pandurata",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Cynanchum laeve"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "rumex-acetosella",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 0.0,
-  "guess": null
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "rosmarinus-officinalis",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Acorus calamus"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "cercis-canadensis",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 1.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Jatropha curcas"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "asarum-canadense",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Passiflora lutea"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "acer-rubrum",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 1.0,
-  "recognised": 1.0,
-  "guess": "Acer pseudoplatanus"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "acer-saccharum",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.5,
-  "recognised": 1.0,
-  "guess": "Acer monspessulanum"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "acer-palmatum",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.5,
-  "genus1": 0.5,
-  "recognised": 1.0,
-  "guess": "Acer japonicum"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "liquidambar-styraciflua",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Laburnum anagyroides"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "platanus-occidentalis",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Acer pseudoplatanus"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "hedera-helix",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Passiflora lutea"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "nelumbo-nucifera",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 1.0,
-  "top5": 1.0,
-  "genus1": 1.0,
-  "recognised": 1.0,
-  "guess": "Nelumbo nucifera"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "tropaeolum-majus",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Stephania japonica"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "helleborus-foetidus",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Acer palmatum"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "ginkgo-biloba",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Bupleurum rigidum"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "zea-mays",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Equisetum fluviatile"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "iris-germanica",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Dracaena bacularis"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "clivia-miniata",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 0.5,
-  "guess": null
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "musa-acuminata",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Nerium oleander"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "sagittaria-latifolia",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Schnella splendens"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "veratrum-viride",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Bupleurum rigidum"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "uvularia-perfoliata",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Cinnamomum verum"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "allium-schoenoprasum",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Eleocharis dulcis"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "pinus-strobus",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Dracaena bacularis"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "thuja-occidentalis",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Stryphnodendron roseiflorum"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "fraxinus-americana",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Burmeistera utleyi"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "juglans-nigra",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 1.0,
-  "top5": 1.0,
-  "genus1": 1.0,
-  "recognised": 1.0,
-  "guess": "Juglans nigra"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "gleditsia-triacanthos",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Eysenhardtia texana"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "albizia-julibrissin",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Gymnosphaera poolii"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "aesculus-hippocastanum",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 1.0,
-  "top5": 1.0,
-  "genus1": 1.0,
-  "recognised": 1.0,
-  "guess": "Aesculus hippocastanum"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "trifolium-repens",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Caryocar coriaceum"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "oxalis-stricta",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.5,
-  "recognised": 1.0,
-  "guess": "Oxalis semiloba"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "toxicodendron-radicans",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Pongamia pinnata"
+  "error": "<urlopen error timed out>"
  },
  {
   "species": "citrus-sinensis",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Prunus padus"
- },
- {
-  "species": "hymenaea-courbaril",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Leptadenia madagascariensis"
- },
- {
-  "species": "cocos-nucifera",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Calathea lutea"
- },
- {
-  "species": "bauhinia-variegata",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.5,
-  "recognised": 1.0,
-  "guess": "Cercis siliquastrum"
- },
- {
-  "species": "polystichum-acrostichoides",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Thelypteris opulenta"
- },
- {
-  "species": "athyrium-filix-femina",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 1.0,
-  "top5": 1.0,
-  "genus1": 1.0,
-  "recognised": 1.0,
-  "guess": "Athyrium filix-femina"
- },
- {
-  "species": "pteridium-aquilinum",
-  "style": "scan",
-  "frame": "blade",
-  "top1": 0.0,
-  "top5": 0.0,
-  "genus1": 0.0,
-  "recognised": 1.0,
-  "guess": "Rugoloa pilosa"
+  "error": "<urlopen error timed out>"
  }
 ]
