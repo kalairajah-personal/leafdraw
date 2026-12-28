@@ -222,5 +222,9 @@
  {
   "species": "citrus-sinensis",
   "error": "<urlopen error timed out>"
+ },
+ {
+  "species": "hymenaea-courbaril",
+  "error": "<urlopen error timed out>"
  }
 ]
